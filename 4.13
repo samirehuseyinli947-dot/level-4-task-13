@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+int main() {
+    int n;
+    cout << "Neçə ədəd daxil edəcəksiniz? ";
+    cin >> n;
+    int arr[n];
+    cout << "Ədədləri daxil edin: ";
+    for (int i = 0; i < n; i++) {
+        cin >> arr[i];
+    }
+    int cem_cüt = 0, cem_tək = 0;
+    for (int i = 0; i < n; i++) {
+        if (i % 2 == 0)  
+            cem_cüt += arr[i];
+        else        
+            cem_tək += arr[i];
+    }
+    cout << "Cüt indeksdəki ədədlərin cəmi: " << cem_cüt << endl;
+    cout << "Tək indeksdəki ədədlərin cəmi: " << cem_tək << endl;
+    return 0;
+}
